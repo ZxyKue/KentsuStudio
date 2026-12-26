@@ -6,7 +6,7 @@
 
 Get the latest standalone Windows build from the Releases tab:
 
-- **[Download KentsuStudio.exe (Latest Release)](https://github.com)**
+- **[Download KentsuStudio.exe (Latest Release)]([https://github.com](https://github.com/ZxyKue/KentsuStudio/releases/tag/v1.0.0))**
 
 > **Note:** No Python installation or external dependencies are required. Simply download `KentsuStudio.exe` and run it. Built-in auto-updates keep you on the latest version automatically.
 
