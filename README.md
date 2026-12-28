@@ -14,7 +14,7 @@ Get the latest standalone Windows build from the Releases tab:
 
 ## Supported Languages
 
-- **App interface:** English and Português (Brasil).
+- **App interface:** English and Portuguese (Brazil).
 - **Generated patch installers:** English, Portuguese (Brazil), Spanish, French, German, Italian, Russian, Japanese, and Korean.
 - **Translation targets:** 36 built-in languages, plus any custom language you type in.
 
@@ -54,7 +54,7 @@ See the [v1.1.0 release notes](https://github.com/ZxyKue/KentsuStudio/releases/t
 - Create custom standalone patch installers featuring 4 HUD layouts, full color customization, static or animated wallpapers (GIF/video), background music (BGM), YouTube trailer previews, and social/credit links.
 
 ### Experience & Customization
-- Interface available in **English** and **Português (Brasil)**.
+- Interface available in **English** and **Portuguese (Brazil)**.
 - Support for translating projects into any target language.
 - **Noir Dark**, **Editorial Light**, and **System Auto** themes synced with Windows.
 - Optional **Discord Rich Presence** integration with privacy controls.
@@ -75,5 +75,5 @@ See the [v1.1.0 release notes](https://github.com/ZxyKue/KentsuStudio/releases/t
 
 - **Team Collaboration:** Dedicated support for manual team translation workflows alongside AI-assisted localization.
 - **More Engines:** Expanded compatibility for additional visual novel and narrative game engines.
-- **More Languages:** Support for additional app interface languages beyond English and Português (Brasil).
+- **More Languages:** Support for additional app interface languages beyond English and Portuguese (Brazil).
 - **More Features:** Ongoing workflow improvements, automation, and polish.
