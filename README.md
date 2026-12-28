@@ -75,4 +75,5 @@ See the [v1.1.0 release notes](https://github.com/ZxyKue/KentsuStudio/releases/t
 
 - **Team Collaboration:** Dedicated support for manual team translation workflows alongside AI-assisted localization.
 - **More Engines:** Expanded compatibility for additional visual novel and narrative game engines.
+- **More Languages:** Support for additional app interface languages beyond English and Português (Brasil).
 - **More Features:** Ongoing workflow improvements, automation, and polish.
