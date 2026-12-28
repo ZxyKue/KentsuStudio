@@ -10,6 +10,8 @@ Get the latest standalone Windows build from the Releases tab:
 
 > **Note:** No Python installation or external dependencies are required. Simply download `KentsuStudio.exe` and run it. Built-in auto-updates keep you on the latest version automatically.
 
+> **Windows SmartScreen:** Kentsu Studio is a standalone executable without a paid commercial code-signing certificate, so Windows may show a "Windows protected your PC" warning the first time you run it. Click **More info → Run anyway** to continue.
+
 ---
 
 ## Supported Languages
