@@ -12,6 +12,14 @@ Get the latest standalone Windows build from the Releases tab:
 
 ---
 
+## Supported Languages
+
+- **App interface:** English and Português (Brasil).
+- **Generated patch installers:** English, Portuguese (Brazil), Spanish, French, German, Italian, Russian, Japanese, and Korean.
+- **Translation targets:** 36 built-in languages, plus any custom language you type in.
+
+---
+
 ## What's New in v1.1.0
 
 - **Real-Time MCP Status Checker:** See which AI client is connected and its last activity, in the sidebar and in **Settings → MCP**.
