@@ -12,6 +12,16 @@ Get the latest standalone Windows build from the Releases tab:
 
 ---
 
+## What's New in v1.1.0
+
+- **Real-Time MCP Status Checker:** See which AI client is connected and its last activity, in the sidebar and in **Settings → MCP**.
+- **1-Click MCP Auto-Installer:** Set up or remove the MCP server in **Claude Code**, **Claude Desktop**, **OpenAI Codex CLI**, **Cursor**, and **Windsurf**.
+- **AgentRouter & TokenRouter:** Two new gateways in the **AI Translation** tab, with model lookup for your account.
+
+See the [v1.1.0 release notes](https://github.com/ZxyKue/KentsuStudio/releases/tag/v1.1.0) for the full list, including fixes.
+
+---
+
 ## Key Features
 
 ### Smart Multi-Engine Extraction
@@ -19,10 +29,12 @@ Get the latest standalone Windows build from the Releases tab:
 - Automatic source language detection based on actual script content, separating dialogues, menus, and UI strings.
 
 ### AI & MCP-Assisted Translation
-- **AI Providers:** Built-in support for **DeepSeek** and **Google Gemini** with temperature controls, custom style prompts, and upfront cost estimation.
+- **AI Providers:** Built-in support for **DeepSeek**, **Google Gemini**, **AgentRouter**, and **TokenRouter** with temperature controls, custom style prompts, and upfront cost estimation.
 - **Sliding Context Window:** Feeds previous dialogue lines from the current scene to preserve gender agreement, character voice, and continuity across batches.
-- **Free Translators:** Zero-API-key translation providers with automatic tag and glossary protection.
+- **Model Lookup:** Fetch the models available to your account, with live pricing for TokenRouter.
+- **Free Translators:** Zero-API-key translation providers with automatic tag and glossary protection, plus a built-in connection test.
 - **Built-in MCP Server:** Compatible with **Claude Code**, **OpenAI Codex CLI**, **Cursor**, **Windsurf**, and other Model Context Protocol clients—allowing your favorite AI assistant to read, review, and translate projects directly with granular permission controls.
+- **1-Click MCP Setup & Live Status:** Install or remove the server from **Settings → MCP** (other MCP servers are preserved and a `.kentsu.bak` backup is kept), see connected clients in real time, and test the bridge with one click.
 
 ### Editor, Review & Quality Audit
 - **Editor & Live Preview:** Real-time dialogue box line-wrapping preview and fast keyboard shortcuts.
@@ -46,7 +58,7 @@ Get the latest standalone Windows build from the Releases tab:
 1. Launch **`KentsuStudio.exe`** and select your preferred interface language on first run.
 2. In the **Projects** tab, click **New Project**, select the game's root folder, confirm the detected source language, and click **Extract Texts**.
 3. Add character names and gender notes in the **Glossary & TM** tab.
-4. Translate dialogues in the **AI Translation** tab (or connect your AI client via **Settings → MCP**).
+4. Translate dialogues in the **AI Translation** tab (or install the MCP server in your AI client via **Settings → MCP**, then restart that client).
 5. Review lines in **Editor & Preview**, run the audit in **Export & Build**, and generate your final patch or custom installer.
 
 ---
