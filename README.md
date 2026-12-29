@@ -22,7 +22,15 @@ Get the latest standalone Windows build from the Releases tab:
 
 ---
 
-## What's New in v1.1.1
+## What's New in v1.1.2 (Emergency Fix)
+
+- **Disk Space Leak Fixed:** Each time an AI client force-closed the MCP server, about 108 MB of unpacked files stayed in the Windows temporary folder. These leftovers, including those from older versions, are now removed automatically when the program or the MCP server starts.
+- **Disk Guard:** With less than 500 MB free, project saves and MCP writes are refused with a clear message instead of filling the drive.
+- **Clear Temporary Files:** New button under **Settings → General**. It never touches projects, translations, memory, or settings.
+
+If you use the MCP server, updating is strongly recommended. See the [v1.1.2 release notes](https://github.com/ZxyKue/KentsuStudio/releases/tag/v1.1.2).
+
+### Also New in v1.1.1
 
 - **Encrypted `.xp3` Packages:** Kirikiri games protected with CXDEC, XOR, or hash-based filters are decrypted in memory, straight from the game folder. The key is found automatically among 440+ known titles, including Yuzusoft games such as Riddle Joker, Sanoba Witch, Senren＊Banka, and Café Stella.
 - **OpenCode Support:** One-click MCP setup and removal, plus a ready-to-copy configuration.
